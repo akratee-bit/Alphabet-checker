@@ -1,0 +1,8 @@
+chr = input("Enter the alphabet you want to check")
+if chr == "A" or "a":
+    print("This is alpabet ")
+elif chr == "B" or "b":
+    print("This is alphabet")
+elif chr == "C" or "c":
+    print("This is alphabet")
+    
